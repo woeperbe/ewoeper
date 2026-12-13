@@ -39,5 +39,9 @@ Shows an eClock32 live: the 32 x 8 LED display, the current readings, the 24 hou
 - mDNS finds only IPv4 answers. If your clock is not listed, type its address.
 - This code was written without compiling it. Send the first build error if there is one.
 
+## Third-party libraries
+Not included in this repository, downloaded by Gradle when you build: Kotlin, AndroidX and Jetpack Compose (Apache 2.0),
+OkHttp (Apache 2.0) and jsoup (MIT). Each keeps its own licence.
+
 ## Licence
 MIT, see [LICENSE](LICENSE).
