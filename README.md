@@ -1,5 +1,7 @@
 # Woeper eClock (Android viewer for the eClock32) (Android, Kotlin + Jetpack Compose)
 
+<img src="docs/app.png" alt="The app showing a clock (drawn illustration, not a screenshot)" width="30%">
+
 Shows an eClock32 live: the 32 x 8 LED display, the current readings, the 24 hour chart, today / all-time ranges and, on a clock with the P1 meter, the month peak page. Same features as the iOS version (EClockIOS).
 
 ## Open and run
